@@ -3,24 +3,18 @@ class Solution {
         int count1=0;
         int count2=0;
         int count3=0;
-        for(int i=0;i<nums.length;i++)
+        int n=nums.length;
+        for(int i=0;i<n;i++)
         {
             if(nums[i]==0)
             {
-            count1++;
+                count1++;
             }
-        }
-        for(int i=0;i<nums.length;i++)
-        {
-            if(nums[i]==1)
+            else if(nums[i]==1)
             {
                 count2++;
             }
-        }
-        for(int i=0;i<nums.length;i++)
-        {
-            if(nums[i]==2)
-            {
+            else{
                 count3++;
             }
         }
@@ -32,7 +26,7 @@ class Solution {
         {
             nums[i]=1;
         }
-        for(int i=count1+count2;i<count1+count2+count3;i++)
+        for(int i=count1+count2;i<nums.length;i++)
         {
             nums[i]=2;
         }
